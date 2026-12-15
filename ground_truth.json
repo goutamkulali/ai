@@ -1,0 +1,108 @@
+{
+  "dataset_name": "calmstacks_sample_case_01",
+  "image_filename": "sample_case_01.dd",
+  "image_sha256": "dd5c9a893394ce6ee21bca5652d5265e1ec1ca56d76dbfbf66de25eb7b0b4877",
+  "total_size_bytes": 14848,
+  "notes": "Synthetic benchmark disk image with fragmented TEXT and PNG files, intact JSON and ZIP artifacts, damaged/truncated PDF, and noise/zero gaps.",
+  "files": [
+    {
+      "gt_id": "gt_01",
+      "logical_filename": "kyc_audit_report.txt",
+      "file_type": "TEXT",
+      "sha256": "ec86387c5700dc3b5ed2246e91ee88f8a50bdbd5805f912dccaa74d9bb461e1e",
+      "byte_size": 373,
+      "is_fragmented": true,
+      "is_corrupted_or_truncated": false,
+      "fragment_offsets": [
+        [
+          1024,
+          1255
+        ],
+        [
+          7168,
+          7309
+        ]
+      ],
+      "expected_pii_types": [
+        "AADHAAR",
+        "PAN",
+        "EMAIL",
+        "PHONE_IN"
+      ]
+    },
+    {
+      "gt_id": "gt_02",
+      "logical_filename": "evidence_diagram.png",
+      "file_type": "PNG",
+      "sha256": "d64d4c230a903450ef87d32ff03005427d030413c15d07c7aa1a7afb012e6427",
+      "byte_size": 2504,
+      "is_fragmented": true,
+      "is_corrupted_or_truncated": false,
+      "fragment_offsets": [
+        [
+          3072,
+          4324
+        ],
+        [
+          10240,
+          11492
+        ]
+      ],
+      "expected_pii_types": []
+    },
+    {
+      "gt_id": "gt_03",
+      "logical_filename": "incident_timeline.json",
+      "file_type": "JSON",
+      "sha256": "43d057ca95c599ffbf3dce8d9f9976c445427f59e5a861c60e43b22ac13436c8",
+      "byte_size": 206,
+      "is_fragmented": false,
+      "is_corrupted_or_truncated": false,
+      "fragment_offsets": [
+        [
+          5632,
+          5838
+        ]
+      ],
+      "expected_pii_types": [
+        "EMAIL",
+        "IPV4"
+      ]
+    },
+    {
+      "gt_id": "gt_04",
+      "logical_filename": "damaged_brief.pdf",
+      "file_type": "PDF",
+      "sha256": "6ea8d7623b623b9986bea5c35785b4efd6060114f2771bccf3e77e0d92b6ebf0",
+      "byte_size": 347,
+      "is_fragmented": false,
+      "is_corrupted_or_truncated": true,
+      "fragment_offsets": [
+        [
+          8704,
+          9051
+        ]
+      ],
+      "expected_pii_types": []
+    },
+    {
+      "gt_id": "gt_05",
+      "logical_filename": "financial_export.zip",
+      "file_type": "ZIP",
+      "sha256": "9caf1fa37072a025d43e8ec2e4d32ff96894e0420610992e275acabcb8768e01",
+      "byte_size": 263,
+      "is_fragmented": false,
+      "is_corrupted_or_truncated": false,
+      "fragment_offsets": [
+        [
+          12800,
+          13063
+        ]
+      ],
+      "expected_pii_types": [
+        "AADHAAR",
+        "PAN"
+      ]
+    }
+  ]
+}

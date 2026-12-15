@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+cache/*.json
+results/*.json
+recovered/*
+!recovered/.gitkeep
+!cache/.gitkeep
+!results/.gitkeep
